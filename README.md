@@ -5,7 +5,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 ## Overview
 
 ### Links
-- Solution URL: [أضف رابط مستودع GitHub هنا لاحقاً]
+- Solution URL: [https://github.com/mouzaouimohamed-creator/qr-code-component/edit/main/README.md]
 - Live Site URL: [أضف رابط الموقع المباشر هنا لاحقاً]
 
 ## My process
